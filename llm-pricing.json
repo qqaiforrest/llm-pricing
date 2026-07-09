@@ -1,0 +1,169 @@
+{
+  "asOf": "2026-07-08",
+  "unit": "USD per 1M tokens",
+  "sources": [
+    {
+      "name": "OpenAI pricing docs",
+      "url": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "name": "Google Gemini API pricing",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing"
+    },
+    {
+      "name": "Anthropic pricing",
+      "url": "https://platform.claude.com/docs/en/pricing"
+    }
+  ],
+  "models": [
+    {
+      "id": "gpt-5.6-sol",
+      "provider": "OpenAI",
+      "name": "GPT-5.6 Sol",
+      "inputPerM": 5,
+      "outputPerM": 30,
+      "contextK": 1000,
+      "tier": "flagship"
+    },
+    {
+      "id": "gpt-5.6-terra",
+      "provider": "OpenAI",
+      "name": "GPT-5.6 Terra",
+      "inputPerM": 2.5,
+      "outputPerM": 15,
+      "contextK": 1000,
+      "tier": "mid"
+    },
+    {
+      "id": "gpt-5.6-luna",
+      "provider": "OpenAI",
+      "name": "GPT-5.6 Luna",
+      "inputPerM": 1,
+      "outputPerM": 6,
+      "contextK": 400,
+      "tier": "budget"
+    },
+    {
+      "id": "gpt-5.5",
+      "provider": "OpenAI",
+      "name": "GPT-5.5",
+      "inputPerM": 5,
+      "outputPerM": 30,
+      "contextK": 1000,
+      "tier": "flagship",
+      "notes": "Cached input $0.50/M; Batch/Flex halves price"
+    },
+    {
+      "id": "gpt-5.4",
+      "provider": "OpenAI",
+      "name": "GPT-5.4",
+      "inputPerM": 2.5,
+      "outputPerM": 15,
+      "contextK": 1000,
+      "tier": "mid"
+    },
+    {
+      "id": "gpt-4.1-nano",
+      "provider": "OpenAI",
+      "name": "GPT-4.1 nano",
+      "inputPerM": 0.1,
+      "outputPerM": 0.4,
+      "contextK": 128,
+      "tier": "budget"
+    },
+    {
+      "id": "claude-fable-5",
+      "provider": "Anthropic",
+      "name": "Claude Fable 5",
+      "inputPerM": 10,
+      "outputPerM": 50,
+      "contextK": 1000,
+      "tier": "flagship"
+    },
+    {
+      "id": "claude-opus-4-8",
+      "provider": "Anthropic",
+      "name": "Claude Opus 4.8",
+      "inputPerM": 5,
+      "outputPerM": 25,
+      "contextK": 1000,
+      "tier": "flagship"
+    },
+    {
+      "id": "claude-sonnet-5",
+      "provider": "Anthropic",
+      "name": "Claude Sonnet 5",
+      "inputPerM": 3,
+      "outputPerM": 15,
+      "contextK": 1000,
+      "tier": "mid",
+      "notes": "Intro pricing $2/$10 through 2026-08-31"
+    },
+    {
+      "id": "claude-haiku-4-5",
+      "provider": "Anthropic",
+      "name": "Claude Haiku 4.5",
+      "inputPerM": 1,
+      "outputPerM": 5,
+      "contextK": 200,
+      "tier": "budget"
+    },
+    {
+      "id": "gemini-3.5-flash",
+      "provider": "Google",
+      "name": "Gemini 3.5 Flash",
+      "inputPerM": 1.5,
+      "outputPerM": 9,
+      "contextK": 1000,
+      "tier": "mid"
+    },
+    {
+      "id": "gemini-3.1-pro",
+      "provider": "Google",
+      "name": "Gemini 3.1 Pro",
+      "inputPerM": 2,
+      "outputPerM": 12,
+      "contextK": 1000,
+      "tier": "flagship",
+      "notes": "Input rate doubles beyond 200K-token prompts"
+    },
+    {
+      "id": "gemini-3.1-flash-lite",
+      "provider": "Google",
+      "name": "Gemini 3.1 Flash-Lite",
+      "inputPerM": 0.25,
+      "outputPerM": 1.5,
+      "contextK": 1000,
+      "tier": "budget"
+    },
+    {
+      "id": "gemini-2.5-pro",
+      "provider": "Google",
+      "name": "Gemini 2.5 Pro",
+      "inputPerM": 1.25,
+      "outputPerM": 10,
+      "contextK": 1000,
+      "tier": "mid",
+      "notes": "Repriced 2026-07-02"
+    },
+    {
+      "id": "gemini-2.5-flash",
+      "provider": "Google",
+      "name": "Gemini 2.5 Flash",
+      "inputPerM": 0.3,
+      "outputPerM": 2.5,
+      "contextK": 1000,
+      "tier": "budget",
+      "notes": "Repriced 2026-07-02"
+    },
+    {
+      "id": "gemini-2.5-flash-lite",
+      "provider": "Google",
+      "name": "Gemini 2.5 Flash-Lite",
+      "inputPerM": 0.1,
+      "outputPerM": 0.4,
+      "contextK": 1000,
+      "tier": "budget"
+    }
+  ]
+}
