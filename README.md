@@ -1,4 +1,4 @@
-# LLM API Pricing (2026-07-08)
+# LLM API Pricing (2026-07-10)
 
 Current pay-as-you-go prices for the major LLM APIs — OpenAI, Anthropic, Google — in one table, with dates and sources. Standard tier, USD per **1 million tokens**. Batch/cache discounts noted where material.
 
@@ -13,7 +13,8 @@ Current pay-as-you-go prices for the major LLM APIs — OpenAI, Anthropic, Googl
 | GPT-5.6 Luna | $1.00 | $6.00 | 400K |  |
 | GPT-5.5 | $5.00 | $30.00 | 1M | Cached input $0.50/M; Batch/Flex halves price |
 | GPT-5.4 | $2.50 | $15.00 | 1M |  |
-| GPT-4.1 nano | $0.10 | $0.40 | 128K |  |
+| GPT-5.4 nano | $0.20 | $1.25 | 400K |  |
+| GPT-4.1 nano | $0.10 | $0.40 | 128K | API shuts down 2026-10-23 — OpenAI recommends GPT-5.4 nano |
 
 ## Anthropic
 
@@ -39,10 +40,10 @@ Current pay-as-you-go prices for the major LLM APIs — OpenAI, Anthropic, Googl
 
 - [OpenAI pricing docs](https://developers.openai.com/api/docs/pricing)
 - [Google Gemini API pricing](https://ai.google.dev/gemini-api/docs/pricing)
-- [Anthropic pricing](https://platform.claude.com/docs/en/pricing)
+- [Anthropic pricing](https://platform.claude.com/docs/en/about-claude/pricing)
 
-Last verified: **2026-07-08**. Prices change often — if you spot a stale number, open an issue or PR.
+Verified against the official pricing pages on 2026-07-10. Spotted a price change? [Open an issue](https://github.com/qqaiforrest/llm-pricing/issues).
 
 ## Data
 
-[llm-pricing.json](./llm-pricing.json) — same data, machine-readable. CC0 / public domain; cite [calcsays.com](https://calcsays.com) if it helps others find the live version.
+Machine-readable copy in [`llm-pricing.json`](./llm-pricing.json). CC0 / public domain — cite [calcsays.com](https://calcsays.com) if it helps others find the live version.
